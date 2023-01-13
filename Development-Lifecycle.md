@@ -1,6 +1,6 @@
 # Analyseren
 
-Ik ben ingedeeld bij het groepje van The Verve Agency. We zijn langs geweest bij The Verve Agency op kantoor en hebben daar een briefing gehad over The Verve Agency en wat de opdracht is. Onze opdracht is om van de cariere pagina op de website een hele interactieve pagina te maken met veel animaties en interacties. Niets is te gek. The Verve Agency heeft soms een lieve hond op kantoor die ook aan skateboarden doet, dus die kan ik bijvoorbeeld namaken met een leuke interactie. Maar alles is mogelijk.
+Ik ben ingedeeld bij het groepje van The Verve Agency. We zijn langs geweest bij The Verve Agency op kantoor en hebben daar een briefing gehad over The Verve Agency en wat de opdracht is. Onze opdracht is om van de cariere pagina op de website een hele interactieve pagina te maken met veel animaties en interacties. Niets is te gek. The Verve Agency heeft soms een lieve hond op kantoor die ook aan skateboarden doet, dus die kan ik bijvoorbeeld namaken met een leuke interactie. Maar alles is mogelijk. Na deze briefing heb ik een debriefing geschreven.
 
 # Schetsen
 
