@@ -19,7 +19,38 @@ Hieronder zie je de breakdown schets die ik heb gemaakt:
 ![IMG_20230113_120104 2737](https://user-images.githubusercontent.com/101579892/212305579-d9ff6da7-b97c-4ffe-a2f5-dc09807d0975.jpg)
 ![IMG_20230113_120113 2736](https://user-images.githubusercontent.com/101579892/212305627-d409b2a6-72b0-42e1-8604-253300bd1f22.jpg)
 
-
 # Bouwen
+
+
+### Codepen probeersels
+Het leek mij een handig idee om wat leuke interactieve onderdelen voor de website eerst alvast te maken zodat ik die later in de website kan plakken. Ik heb bijvoorbeeld al de hond en het skateboard gemaakt in codepen, ook heb ik een leuk effect gemaakt met letters die ik wil gaan gebruiken voor het 'join us now' gedeelte:
+
+[Dog on skateboard codepen](https://codepen.io/R522022/pen/bGjqvPo)
+
+[Skateboard](https://codepen.io/R522022/pen/abjwojJ)
+
+[Letters voor join us now](https://codepen.io/R522022/pen/dyjvgjj)
+
+### Hover zaklamp
+
+Ik had eerst een leuk idee om bij het eerste quote gedeelte de cursor te laten achtervolgen met een soort neon slang. Dit leek mij nog iets te moeilijk om te gaan maken en had daarna een leuk idee om de cursor te laten veranderen in een zaklamp en de zwarte achtergrond een beetje te laten verlichten waardoor je de woorden die erachter staan kan lezen.
+
+Tot nu toe ben ik al best wel tevreden wat ik heb gemaakt. Ik heb het weten te maken dankzij een heel goed en duidelijk filmpje op youtube:
+
+[Custom cursors](https://www.youtube.com/watch?v=rfpRZ2t_BrQ)
+
+Ik heb een zaklamp cursor als volgt toegevoegd als je over het zwarte gedeelte hovert:
+
+```CSS
+.design-history:hover{
+        cursor:URL('/assets/flashlight-svgrepo-com.svg'), auto;
+    }
+```
+
+Ik wilde dat de tekst onder het zwarte vlak niet te selecteren is, daarvoor heb ik de volgende property gebruikt:
+
+```CSS
+user-select: none;
+```
 # Integreren
 # Testen
