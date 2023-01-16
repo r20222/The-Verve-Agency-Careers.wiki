@@ -31,6 +31,8 @@ Het leek mij een handig idee om wat leuke interactieve onderdelen voor de websit
 
 [Letters voor join us now](https://codepen.io/R522022/pen/dyjvgjj)
 
+De ogen van de hond volgen de cursor, dit heb ik weten te maken met de hulp van deze codepen: [JS Eyes follow cursor](https://codepen.io/natan-sitanggang/pen/YzpZXKR?editors=1010)
+
 ### Hover zaklamp
 
 Ik had eerst een leuk idee om bij het eerste quote gedeelte de cursor te laten achtervolgen met een soort neon slang. Dit leek mij nog iets te moeilijk om te gaan maken en had daarna een leuk idee om de cursor te laten veranderen in een zaklamp en de zwarte achtergrond een beetje te laten verlichten waardoor je de woorden die erachter staan kan lezen.
