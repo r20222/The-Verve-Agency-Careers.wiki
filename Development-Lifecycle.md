@@ -54,5 +54,31 @@ Ik wilde dat de tekst onder het zwarte vlak niet te selecteren is, daarvoor heb 
 ```CSS
 user-select: none;
 ```
+
+### moving gradient background
+
+Ik heb bedacht dat het voor de mobile-first versie misschien leuk is om ipv de zaklamp een coole moving gradient background te maken. Dit is mij gelukt door het toevoegen van een keyframe en door background-size toe te voegen en door background-position te veranderen in de CSS. Bekijk de volgende code:
+
+```CSS
+.cool-gradient{
+  background: linear-gradient(to top left, var(--verve-red), orange, yellow);
+  background-size: 800%;
+  animation: gradient-movement 5s linear infinite;
+  background-position: right bottom;
+}
+
+@keyframes gradient-movement{
+  0%{
+    background-position: 0% 50%;
+  }
+  50%{
+    background-position: 90% 100%;
+  }
+  100%{
+    background-position: 0% 50%;
+  }
+}
+```
+
 # Integreren
 # Testen
