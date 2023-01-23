@@ -80,7 +80,7 @@ Ik heb bedacht dat het voor de mobile-first versie misschien leuk is om ipv de z
 }
 ```
 
-###Scroll-timeline
+### Scroll-timeline
 
 Ik had op de website van CSS tricks gelezen over hoe je een animatie kan maken die beweegt op scroll, de `@scroll-timeline`. Helaas werkt deze bij moderne browsers nog niet. Dus dit is misschien iets van de toekomst. Nu kan je zulke dingen ook maken maar heb je ook JavaScript nodig.
 
