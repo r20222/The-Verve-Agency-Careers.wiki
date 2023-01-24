@@ -84,6 +84,26 @@ Ik heb bedacht dat het voor de mobile-first versie misschien leuk is om ipv de z
 
 Ik had op de website van CSS tricks gelezen over hoe je een animatie kan maken die beweegt op scroll, de `@scroll-timeline`. Helaas werkt deze bij moderne browsers nog niet. Dus dit is misschien iets van de toekomst. Nu kan je zulke dingen ook maken maar heb je ook JavaScript nodig.
 
+### Image carousel
+
+Ik heb met behulp van een video op youtube een image carousel gemaakt.
+
+[Youtube video image carousel](https://www.youtube.com/watch?v=9HcxHDS2w1s)
+
+In mijn image carousel werden sommige foto's vervormd omdat ze te groot waren voor de omtrek. Dit heb ik weten te verhelpen dankzij deze video:
+
+[Youtube video image object-fit](https://www.youtube.com/shorts/oRnHwnT5jWU)
+
+Door `object-fit:cover;` toe te passen in mijn code is de foto nu mooi :)
+
+```CSS
+.foto3, .foto4{
+    height: 280px;
+    width: 300px;
+    object-fit: cover;
+  }
+```
+
 # Integreren
 
 Bij het integreren van de website had ik eerst een probleem die ik nog nooit had gehad. Ik kreeg bij het live zetten van de website niet de website te zien, maar de readme. Dit kwam omdat ik de index.html careers.html had genoemd. Dit werkt niet omdat github eerst zoekt naar de index en als die niet erin staat krijg je dus de readme te zien. Gelukkig heb ik dit kunnen oplossen.
