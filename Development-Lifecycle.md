@@ -104,6 +104,18 @@ Door `object-fit:cover;` toe te passen in mijn code is de foto nu mooi :)
   }
 ```
 
+### Overflow design history field
+
+Ik had soms text overflow bij het design history field van de woorden die eronder vandaan kwamen. Dit het ik weten op te lossen door de container waar de tekst inzat een duidelijke breedte en hoogte te geven, en dan `overflow: hidden;` te geven.
+
+```CSS
+.random-text{
+      height:64.8vh;
+      width:100vw;
+      overflow:hidden;
+    }
+```
+
 # Integreren
 
 Bij het integreren van de website had ik eerst een probleem die ik nog nooit had gehad. Ik kreeg bij het live zetten van de website niet de website te zien, maar de readme. Dit kwam omdat ik de index.html careers.html had genoemd. Dit werkt niet omdat github eerst zoekt naar de index en als die niet erin staat krijg je dus de readme te zien. Gelukkig heb ik dit kunnen oplossen.
