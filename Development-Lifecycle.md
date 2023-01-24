@@ -128,6 +128,22 @@ Als mijn hondje uit beeld ging skaten werd automatisch het beeldscherm ook brede
 }
 ```
 
+### zaklamp blijft te lang aan
+
+Dit was een hele moeilijke issue. De zaklamp bleef aan nadat je het donkere veld had verlaten. Dit moest niet. Uiteindelijk heb ik dit opgelost door de volgende code:
+
+```CSS
+.light:hover{
+    opacity:0;
+    }
+```
+
+```JS
+designHistory.addEventListener('mouseleave', function(){
+  cursor.classList.remove('light');
+});
+```
+
 # Integreren
 
 Bij het integreren van de website had ik eerst een probleem die ik nog nooit had gehad. Ik kreeg bij het live zetten van de website niet de website te zien, maar de readme. Dit kwam omdat ik de index.html careers.html had genoemd. Dit werkt niet omdat github eerst zoekt naar de index en als die niet erin staat krijg je dus de readme te zien. Gelukkig heb ik dit kunnen oplossen.
