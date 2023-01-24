@@ -116,6 +116,18 @@ Ik had soms text overflow bij het design history field van de woorden die eronde
     }
 ```
 
+### animation overflow
+
+Als mijn hondje uit beeld ging skaten werd automatisch het beeldscherm ook breder. Dit is niet wat ik wil en kwam door mijn vorige oplossing op het idee om de hond in een container te plaatsen en die container een breedte te geven en dan overflow: hidden; dit heeft geholpen :)
+
+```CSS
+.dog-container{
+  width:100vw;
+  height: auto;
+  overflow:hidden;
+}
+```
+
 # Integreren
 
 Bij het integreren van de website had ik eerst een probleem die ik nog nooit had gehad. Ik kreeg bij het live zetten van de website niet de website te zien, maar de readme. Dit kwam omdat ik de index.html careers.html had genoemd. Dit werkt niet omdat github eerst zoekt naar de index en als die niet erin staat krijg je dus de readme te zien. Gelukkig heb ik dit kunnen oplossen.
