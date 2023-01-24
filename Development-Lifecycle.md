@@ -149,3 +149,15 @@ designHistory.addEventListener('mouseleave', function(){
 Bij het integreren van de website had ik eerst een probleem die ik nog nooit had gehad. Ik kreeg bij het live zetten van de website niet de website te zien, maar de readme. Dit kwam omdat ik de index.html careers.html had genoemd. Dit werkt niet omdat github eerst zoekt naar de index en als die niet erin staat krijg je dus de readme te zien. Gelukkig heb ik dit kunnen oplossen.
 
 # Testen
+
+### lighthouse test
+
+Ik heb een lighthouse test gedaan en daar kwam deze score uit:
+![image](https://user-images.githubusercontent.com/101579892/214345348-08b4b140-0e2f-4c61-b369-b6c9b583a899.png)
+
+Nadat ik een `title="menu"` had toegevoed aan de button kreeg ik de volgende score uit de test:
+![image](https://user-images.githubusercontent.com/101579892/214345662-1338915e-fb1a-4f9f-a922-24e4403ca615.png)
+
+Nu zou ik nog een paar handmatige test moeten doen zoals door de website heen tabben, en luisteren naar de screenreader of dat werkt.
+
+
