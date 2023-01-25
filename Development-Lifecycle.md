@@ -12,6 +12,12 @@ Ik heb een aantal schetsen gemaakt om wat ideeen op papier te zetten:
 
 ![IMG_20230113_120046 2734](https://user-images.githubusercontent.com/101579892/212305438-1ee729eb-80f0-422c-a2fa-9dd400d059bd.jpg)
 
+![IMG_20230125_164943 2891](https://user-images.githubusercontent.com/101579892/214610429-032ecf3a-ccf3-4fbf-a914-e29539985f57.jpg)
+
+![IMG_20230125_164951 2890](https://user-images.githubusercontent.com/101579892/214610517-d9b634dd-674c-4f50-8b8a-1297c00670bb.jpg)
+
+![IMG_20230125_164957 2889](https://user-images.githubusercontent.com/101579892/214610613-080824b7-52a0-4c9d-a0df-6410e2781bba.jpg)
+
 
 Hieronder zie je de breakdown schets die ik heb gemaakt:
 
@@ -143,6 +149,13 @@ designHistory.addEventListener('mouseleave', function(){
   cursor.classList.remove('light');
 });
 ```
+
+### Cool underline hover
+
+De desktop website van The Verve Agency heeft bij de navigatie een hele coole underline hover. Ik heb op instagram toevallig dit codevoorbeeld gezien waardoor ik dit gemakkelijk kon namaken. Ik heb zelf de kleur aangepast en het lijntje iets dunner gemaakt.
+
+![screenshot-code](https://user-images.githubusercontent.com/101579892/214611446-956435d7-13c9-44ea-ba81-57063e3a3cb3.jpg)
+
 
 # Integreren
 
