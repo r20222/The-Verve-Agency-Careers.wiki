@@ -1,6 +1,6 @@
 # Analyseren
 
-Ik ben ingedeeld bij het groepje van The Verve Agency. We zijn langs geweest bij The Verve Agency op kantoor en hebben daar een briefing gehad over The Verve Agency en wat de opdracht is. Onze opdracht is om van de cariere pagina op de website een hele interactieve pagina te maken met veel animaties en interacties. Niets is te gek. The Verve Agency heeft soms een lieve hond op kantoor die ook aan skateboarden doet, dus die kan ik bijvoorbeeld namaken met een leuke interactie. Maar alles is mogelijk. Na deze briefing heb ik een debriefing geschreven.
+Ik ben ingedeeld bij het groepje van The Verve Agency. We zijn langs geweest bij The Verve Agency op kantoor en hebben daar een briefing gehad over The Verve Agency en wat de opdracht is. Onze opdracht is om van de cariere pagina op de website een hele interactieve pagina te maken met veel animaties en interacties. Niets is te gek. The Verve Agency heeft soms een lieve hond op kantoor die ook aan skateboarden doet, dus die kan ik bijvoorbeeld namaken met een leuke interactie. Maar alles is mogelijk. Na deze briefing heb ik een debriefing geschreven. Voordat ik echt begon met mijn ideeën uit te werken heb ik eerst zorgvuldig de bestaande website doorgenomen, zodat ik een goed beeld heb van de website. Het leuke aan deze opdracht is dat ik zoveel gekke dingen mag gaan uitwerken als ik wil, dit betekend ook dat ik er voor heb gekozen om mij met animaties niet persé aan de huisstijl te houden omdat het mij zou limiteren. Wel houd ik mij aan de huisstijl bij dingen zoals bijvoorbeeld de navigatie en paragrafen en tekst kleur.
 
 # Ontwerpen
 
@@ -89,6 +89,30 @@ Ik heb bedacht dat het voor de mobile-first versie misschien leuk is om ipv de z
 ### Scroll-timeline
 
 Ik had op de website van CSS tricks gelezen over hoe je een animatie kan maken die beweegt op scroll, de `@scroll-timeline`. Helaas werkt deze bij moderne browsers nog niet. Dus dit is misschien iets van de toekomst. Nu kan je zulke dingen ook maken maar heb je ook JavaScript nodig.
+
+### IntersectionObserver
+
+Ik wilde net zoals op de website van The Verve Agency dat de verschillende pagina onderdelen rustig het beeld in zouden verschijnen. Helaas kan dit niet met de scroll-timeline, maar wel met een IntersectionObserver. Omdat ik het niet snpte hoe ik dit moest maken heb ik een filmpje opgezocht op youtube:
+
+[Youtube IntersectionObserver](https://www.youtube.com/watch?v=T33NN_pPeNI)
+
+Ik heb wat ik in dit filmpje zie precies overgenomen. Wat ik goed begrijp is de CSS, maar de JavaScript vind ik nog erg lastig. Dus ik zou onderstaande code graag nog een keer uitgelegd willen krijgen.
+
+```JS
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry) =>{
+    console.log(entry)
+    if (entry.isIntersecting){
+      entry.target.classList.add('show');
+    } else {
+      entry.target.classList.remove('show');
+    } 
+  });
+});
+
+const hiddenElements = document.querySelectorAll('.hidden');
+hiddenElements.forEach((el) => observer.observe(el));
+```
 
 ### Image carousel
 
