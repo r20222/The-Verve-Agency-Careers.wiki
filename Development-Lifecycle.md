@@ -25,6 +25,15 @@ Hieronder zie je de breakdown schets die ik heb gemaakt:
 ![IMG_20230113_120104 2737](https://user-images.githubusercontent.com/101579892/212305579-d9ff6da7-b97c-4ffe-a2f5-dc09807d0975.jpg)
 ![IMG_20230113_120113 2736](https://user-images.githubusercontent.com/101579892/212305627-d409b2a6-72b0-42e1-8604-253300bd1f22.jpg)
 
+Tijdens een schets les die we gehad hebben gingen we ineens ook allemaal schetsen maken van eventuele animaties. Ik had daarvoor al de meeste schetsen gemaakt van de animaties die ik wilde gaan maken dus vond het lastig om nog weer andere ideeën te gaan uitwerken omdat ik al druk bezig was met animaties uit te werken. Maar ondanks dat heb ik toch een aantal leuke ideeën bedacht waarvan ik zelfs het image carousel heb uitgewerkt op mijn website, De andere dingen heb ik niet p mijn website uitgewerkt omdat ik er gewoon te weinig tijd voor had. Bekijk hieronder mijn schetsen van die dag:
+
+![IMG_20230128_125933 2905](https://user-images.githubusercontent.com/101579892/215265461-2ed1c0a6-2c7a-467a-bb04-9df4b698d20b.jpg)
+
+![IMG_20230128_125913 2906](https://user-images.githubusercontent.com/101579892/215265468-7e659210-3148-4cda-8699-5d4695aec57a.jpg)
+
+
+
+
 # Bouwen
 
 
